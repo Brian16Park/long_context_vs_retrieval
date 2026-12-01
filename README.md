@@ -1,11 +1,11 @@
 # Long Context vs. Retrieval, at Matched Cost
 
-Final project for Big Data Systems (Stony Brook University), Group 9: Brian Park, Vishnu Malladi, Shirisha Gajendra.
+Final project for Big Data Systems (Stony Brook University), Group 7: Brian Park, Vishnu Malladi, Shirisha Gajendra.
 
 We compare two ways of answering questions about a document collection with an LLM, at **equal dollar cost per question**:
 
 - **Long context (LC):** the whole corpus in the prompt, with prompt caching.
-- **Retrieval (RAG):** dense search over the corpus (optionally reranked) and only the top k paragraphs in the prompt.
+- **Retrieval (RAG):** dense search over the corpus (reranked) and only the top k paragraphs in the prompt.
 
 Both use the same model (Claude Haiku 5.5), instructions and questions: multi-hop questions from MuSiQue and 2WikiMultihopQA, in shared corpora of 16K to 512K tokens, priced at 1 to 1,000 questions per cached corpus.
 
